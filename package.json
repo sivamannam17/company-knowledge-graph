@@ -1,0 +1,14 @@
+{
+  "name": "company-knowledge-graph",
+  "version": "1.0.0",
+  "description": "Interactive portal for exploring the Company Knowledge Graph",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node server.js",
+    "client": "cd client && npm start",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

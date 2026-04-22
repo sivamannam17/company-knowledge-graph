@@ -1,0 +1,8 @@
+node_modules/
+.env
+client/build/
+server/data/graph_data.json
+*.pkl
+__pycache__/
+*.pyc
+.DS_Store
